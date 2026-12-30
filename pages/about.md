@@ -29,7 +29,7 @@ Upon initially setting out to complete this project, I was somewhat naive about 
 
 First, many of the structures included in the official listing have undergone significant renovation. In some cases, such as with Big Ridge State Park's cabins, portions of the structures are modern while other portions (in this case the fireplaces and living rooms) have been historically preserved. 
 
-Second, in many cases no preservation has been completed and the structures are in such a poor and incomplete state that they need to be defined as "ruins" rather than "extant" structures. This is particularly true of many of the structures found in CCC camps, particularly barracks and other structures that were intended to be temporary.
+Second, in many cases no preservation has been completed and the structures are in such a poor and incomplete state that they need to be defined as "ruins" rather than "extant" structures. These are not included in the final inventory but are instead documented as a separate category. This is particularly true of many of the structures found in CCC camps, like barracks and other structures that were intended to be temporary.
 
 Because the condition of many of the structures I encountered was poorer than expected, my criteria for inclusion in the listing became looser than I initially intended. Walls have been included in the inventory as for some parks, like Booker T. Washington, they were some of the few structures left. Removing them would decrease the number of parks represented in the project. 
 
